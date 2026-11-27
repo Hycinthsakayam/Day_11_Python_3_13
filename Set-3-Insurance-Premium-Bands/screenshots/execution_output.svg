@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="385" viewBox="0 0 1100 385">
+<rect width="100%" height="100%" rx="12" fill="#1e2228"/>
+<rect width="1100" height="54" rx="12" fill="#303640"/>
+<text x="30" y="35" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#eef2f5">Python 3.13 — Set 3 Insurance Premium Bands — Run output</text>
+<text x="30" y="80" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Name           BMI BMI band            Premium</text>
+<text x="30" y="105" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Anu          20.96Normal         ₹    800.00</text>
+<text x="30" y="130" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Bharat       26.78Overweight     ₹   1980.00</text>
+<text x="30" y="155" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Cathy        28.12Overweight     ₹   1320.00</text>
+<text x="30" y="180" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Deepak       32.87Obese          ₹   3168.00</text>
+<text x="30" y="205" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Ezhil        21.26Normal         ₹    800.00</text>
+<text x="30" y="230" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Fathima      28.04Overweight       Ineligible</text>
+<text x="30" y="255" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7"></text>
+<text x="30" y="280" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Conversion demo:</text>
+<text x="30" y="305" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Converted '42' to 42.</text>
+<text x="30" y="330" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">ValueError: '' cannot be converted to int.</text>
+<text x="30" y="355" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">ValueError: 'abc' cannot be converted to int.</text>
+</svg>
