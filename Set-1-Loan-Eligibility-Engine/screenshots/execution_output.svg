@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="410" viewBox="0 0 1100 410">
+<rect width="100%" height="100%" rx="12" fill="#1e2228"/>
+<rect width="1100" height="54" rx="12" fill="#303640"/>
+<text x="30" y="35" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#eef2f5">Python 3.13 — Set 1 Loan Eligibility Engine — Run output</text>
+<text x="30" y="80" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Applicant  Decision                             Rate Product</text>
+<text x="30" y="105" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">--------------------------------------------------------------------</text>
+<text x="30" y="130" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Asha       Eligible                             8.5% Preferred</text>
+<text x="30" y="155" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Bala       Rejected: EMI ratio above 45%        0.0% N/A</text>
+<text x="30" y="180" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Charan     Review required                     11.0% Standard</text>
+<text x="30" y="205" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Divya      Rejected: age outside 21-60          0.0% N/A</text>
+<text x="30" y="230" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Eshan      Rejected: income must be positive    0.0% N/A</text>
+<text x="30" y="255" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Farah      Rejected: low score                 13.0% Limited</text>
+<text x="30" y="280" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Gokul      Rejected: age outside 21-60          0.0% N/A</text>
+<text x="30" y="305" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Hari       Rejected: employment type invalid    0.0% N/A</text>
+<text x="30" y="330" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Isha       Rejected: too many existing loans    0.0% N/A</text>
+<text x="30" y="355" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Jeeva      Eligible                             9.5% Standard</text>
+<text x="30" y="380" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Batch completed: 10 records were processed.</text>
+</svg>
