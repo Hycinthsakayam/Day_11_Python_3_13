@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" rx="12" fill="#1e2228"/>
+<rect width="1100" height="54" rx="12" fill="#303640"/>
+<text x="30" y="35" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#eef2f5">Python 3.13 — Set 2 Utility Billing Calculator — Run output</text>
+<text x="30" y="80" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Month        Units        Bill</text>
+<text x="30" y="105" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">1               95      281.75</text>
+<text x="30" y="130" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">2              110      333.20</text>
+<text x="30" y="155" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">3              150      490.00</text>
+<text x="30" y="180" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">4              190      646.80</text>
+<text x="30" y="205" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">5              205      715.40</text>
+<text x="30" y="230" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">6              250      980.00</text>
+<text x="30" y="255" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">7              320     1391.60</text>
+<text x="30" y="280" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">8              390     1803.20</text>
+<text x="30" y="305" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">9              405     1901.20</text>
+<text x="30" y="330" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">10             450     2254.00</text>
+<text x="30" y="355" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">11             180      607.60</text>
+<text x="30" y="380" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">12             120      372.40</text>
+<text x="30" y="405" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7"></text>
+<text x="30" y="430" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Detailed example - 401 units:</text>
+<text x="30" y="455" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Energy + fixed:          ₹   1908.00</text>
+<text x="30" y="480" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Late surcharge:          ₹     95.40</text>
+<text x="30" y="505" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Online rebate:           ₹     38.16</text>
+<text x="30" y="530" font-family="Consolas,monospace" font-size="17" fill="#d5e2d7">Total payable:           ₹   1965.24</text>
+</svg>
